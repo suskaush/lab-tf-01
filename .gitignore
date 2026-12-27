@@ -1,0 +1,23 @@
+# Downloaded Terraform providers and modules
+**/.terraform/*
+
+# Terraform state and state backups
+*.tfstate
+*.tfstate.*
+
+# Saved deployment plans: use these filename conventions
+*.tfplan
+tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local Terraform CLI settings
+.terraformrc
+terraform.rc
+
+# Local environment files
+.env
+.env.*
+!.env.example
